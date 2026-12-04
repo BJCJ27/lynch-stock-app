@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+
+# Environment and editor files
+.env
+.DS_Store
+.vscode/
+.idea/
